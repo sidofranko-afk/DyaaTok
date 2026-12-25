@@ -1,0 +1,51 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080b12;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header, nav {
+  background: #101725;
+}
+
+.logo {
+  color: #19aaff;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.video {
+  background: linear-gradient(145deg, #101d35, #05070c);
+}
+
+button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:active {
+  transform: scale(0.92);
+}
+
+.upload {
+  background: #168cff;
+  border-radius: 10px;
+}
+
+nav button {
+  color: #ffffff;
+}
+
+.info {
+  color: #ffffff;
+}
+
+.actions button {
+  filter: drop-shadow(0 2px 5px #000);
+}
