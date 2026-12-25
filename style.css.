@@ -6,46 +6,88 @@
 body {
   margin: 0;
   background: #080b12;
-  color: #ffffff;
+  color: white;
   font-family: Arial, sans-serif;
 }
 
-header, nav {
-  background: #101725;
+header {
+  text-align: center;
+  padding: 15px;
+  background: #101827;
+  border-bottom: 2px solid #087cff;
 }
 
-.logo {
-  color: #19aaff;
-  font-weight: 900;
-  letter-spacing: -1px;
+header h1 {
+  font-size: 32px;
+  margin: 5px;
 }
 
-.video {
-  background: linear-gradient(145deg, #101d35, #05070c);
+header span {
+  color: #087cff;
 }
 
-button {
-  cursor: pointer;
-  transition: 0.2s;
+.feed {
+  padding: 15px;
+  padding-bottom: 220px;
 }
 
-button:active {
-  transform: scale(0.92);
+.welcome {
+  text-align: center;
+  padding: 25px 10px;
 }
 
 .upload {
-  background: #168cff;
+  position: fixed;
+  bottom: 65px;
+  width: 100%;
+  padding: 12px;
+  background: #101827;
+  text-align: center;
+}
+
+input {
+  max-width: 100%;
+  margin: 10px;
+}
+
+button {
+  background: #087cff;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.video-post {
+  background: #151c29;
+  padding: 12px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+}
+
+.video-post video {
+  width: 100%;
+  max-height: 500px;
   border-radius: 10px;
 }
 
-nav button {
-  color: #ffffff;
+.video-post button {
+  margin: 5px;
 }
 
-.info {
-  color: #ffffff;
+nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #101827;
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 5px;
 }
 
-.actions button {
-  filter: drop-shadow(0 2px 5px #000);
+nav a {
+  color: white;
+  text-decoration: none;
 }
